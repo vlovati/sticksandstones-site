@@ -3,18 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sticks and Stones</title>
-<meta name="description" content="Sticks and Stones: de 1 a 4 aldeões defendem a vila medieval contra hordas com qualquer coisa que conseguirem pegar.">
+<title>Sticks and Stones · Lovati</title>
+<meta name="description" content="Sticks and Stones, jogo da Lovati: de 1 a 4 aldeões defendem a vila medieval contra hordas com qualquer coisa que conseguirem pegar. A co-op horde game by Lovati.">
 <link rel="icon" href="favicon.png">
 <style>
   :root { --tinta: #2b1d12; --pergaminho: #efe2c4; --ouro: #b8862b; }
   body { margin: 0; background: var(--pergaminho); color: var(--tinta); font-family: Georgia, "Times New Roman", serif;
          line-height: 1.6; }
-  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 48px; text-align: center; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 48px; text-align: center; }
   img.logo { width: min(100%, 560px); height: auto; }
   h1 { font-size: 1.6rem; margin: 8px 0 4px; }
-  p { font-size: 1.1rem; }
+  h2 { font-size: 1.3rem; margin-top: 36px; }
+  p, li { font-size: 1.05rem; }
   .en { color: #5a4630; font-style: italic; }
+  .por { font-size: 1rem; margin-top: 0; }
+  figure { margin: 18px 0; }
+  figure img { width: 100%; height: auto; border: 3px solid #cdb98f; border-radius: 6px; }
+  figcaption { font-size: .95rem; color: #5a4630; }
+  .grade { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 640px) { .grade { grid-template-columns: 1fr; } }
+  table.ficha { margin: 0 auto; border-collapse: collapse; text-align: left; }
+  table.ficha td { padding: 4px 12px; border-bottom: 1px solid #cdb98f; }
+  ul.lista { text-align: left; display: inline-block; max-width: 680px; }
   footer { border-top: 1px solid #cdb98f; margin-top: 40px; padding-top: 16px; font-size: .95rem; }
   a { color: #7a4a12; }
 </style>
@@ -22,14 +32,55 @@
 <body>
 <main>
   <img class="logo" src="logo.png" alt="Sticks and Stones">
+  <p class="por">um jogo de <strong>Lovati</strong> · <span class="en">a game by <strong>Lovati</strong></span></p>
   <h1>Defenda a vila com qualquer coisa que estiver à mão</h1>
   <p>De 1 a 4 aldeões, em cooperação online, enfrentam hordas de galinhas, goblins, bandidos e cavaleiros usando
      gravetos, pedras, ferramentas, comida e até animais. Cada objeto tem as suas próprias habilidades.</p>
-  <p class="en">1–4 villagers defend their medieval village against hordes, online co-op, using anything they can
-     pick up. Every item has its own abilities.</p>
-  <p>Em desenvolvimento para PC. Lançamento previsto na Steam.<br>
-     <span class="en">In development for PC. Coming to Steam.</span></p>
+  <p class="en">1–4 villagers defend their medieval village against waves of enemies in online co-op, using anything
+     they can pick up. Every item has its own abilities.</p>
+
+  <figure>
+    <img src="img/vila.jpg" alt="Aldeão na rua da vila entre duas ondas, com o mapa e as habilidades na tela">
+    <figcaption>A vila entre duas ondas · <span class="en">The village between waves</span></figcaption>
+  </figure>
+
+  <h2>Sobre o jogo · <span class="en">About the game</span></h2>
+  <ul class="lista">
+    <li>Hordas que crescem a cada onda, com chefes no fim de cada grupo de ondas.
+        <span class="en">Growing waves of enemies, with a boss at the end of each set.</span></li>
+    <li>Tudo que se pega na vila vira arma: forcado, ancinho, panela, cadeira, pão, galinha. Cada um com 3 habilidades
+        e uma habilidade máxima.
+        <span class="en">Everything in the village is a weapon: pitchfork, rake, pan, chair, bread, chicken. Each one
+        has 3 abilities and an ultimate.</span></li>
+    <li>Cooperação online para até 4 jogadores, ou sozinho.
+        <span class="en">Online co-op for up to 4 players, or solo.</span></li>
+    <li>Visual de desenho animado, com aldeões personalizáveis.
+        <span class="en">Cartoon look with customizable villagers.</span></li>
+  </ul>
+
+  <div class="grade">
+    <figure>
+      <img src="img/ancinho.jpg" alt="Aldeão golpeando com um ancinho">
+      <figcaption>Um ancinho também serve · <span class="en">A rake works too</span></figcaption>
+    </figure>
+    <figure>
+      <img src="img/bandidos.jpg" alt="Grupo de bandidos na vila">
+      <figcaption>Bandidos chegando · <span class="en">Bandits are coming</span></figcaption>
+    </figure>
+  </div>
+
+  <h2>Ficha · <span class="en">Facts</span></h2>
+  <table class="ficha">
+    <tr><td>Desenvolvedor e editora · <span class="en">Developer and publisher</span></td><td><strong>Lovati</strong> (independente, Brasil · <span class="en">independent, Brazil</span>)</td></tr>
+    <tr><td>Gênero · <span class="en">Genre</span></td><td>Ação, sobrevivência a hordas, cooperativo · <span class="en">Action, horde survival, co-op</span></td></tr>
+    <tr><td>Jogadores · <span class="en">Players</span></td><td>1–4, online</td></tr>
+    <tr><td>Plataforma · <span class="en">Platform</span></td><td>PC (Windows)</td></tr>
+    <tr><td>Situação · <span class="en">Status</span></td><td>Em desenvolvimento; lançamento previsto na Steam · <span class="en">In development; coming to Steam</span></td></tr>
+    <tr><td>Idiomas · <span class="en">Languages</span></td><td>Português; English e Español previstos · <span class="en">Portuguese; English and Spanish planned</span></td></tr>
+  </table>
+
   <footer>
+    Sticks and Stones © 2026 Lovati<br>
     <a href="privacidade.html">Política de privacidade</a> · <a href="privacy.html">Privacy policy</a><br>
     Contato / Contact: <a href="mailto:contato@playsticksandstones.com">contato@playsticksandstones.com</a>
   </footer>
